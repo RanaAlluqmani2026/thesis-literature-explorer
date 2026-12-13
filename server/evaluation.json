@@ -1,0 +1,7 @@
+{
+  "training_titles": 540,
+  "test_titles": 180,
+  "training_pairs": 2160,
+  "test_pairs": 720,
+  "synthetic_test_average_precision": 0.9994699283791962
+}
